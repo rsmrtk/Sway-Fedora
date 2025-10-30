@@ -1,0 +1,246 @@
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: JetBrainsMono Nerd Font;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: #1a1c2b; /* Reduced opacity background */ 
+}
+
+.modules-right {
+  /* background-color: #1a1c2b; */
+  border-radius: 5px 0px 0px 5px;
+}
+
+window#waybar {
+  background-color: rgba(0, 0, 0, 0);
+}
+
+#custom-launcher {
+  font-size: 20px;
+  color: #00bfff;
+  padding-right: 10px;
+  background-color: #1a1c2b;
+}
+
+/* #cpu, */
+/* #memory */
+/* #temperature{ */
+/*   font-size: 15px; */
+/*   margin-top: 5px; */
+/*   margin-bottom: 5px; */
+/*   background-color: #2a2d45; */
+/* } */
+/**/
+/* #cpu { */
+/*   color: #eed49f; */
+/*   padding: 0px 10px 0px 12px; */
+/*   border-radius: 5px 0px 0px 5px; */
+/* } */
+/**/
+/* #memory { */
+/*   color: #a6da95; */
+/*   padding: 0px 10px 0px 0px; */
+/* } */
+/**/
+/* #temperature { */
+/*   color: #8aadf4; */
+/*   padding: 0px 12px 0px 0px; */
+/*   border-radius: 0px 5px 5px 0px; */
+/* } */
+
+#cpu,
+#memory,
+#temperature {
+  font-size: 15px;
+  background: #2a2d45;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+#cpu {
+  color: #eed49f;
+  padding: 0px 10px 0px 12px;
+  border-radius: 5px 0px 0px 5px;
+}
+
+#memory {
+  color: #a6da95;
+  padding: 0px 10px 0px 0px;
+}
+
+#temperature {
+  color: #8aadf4;
+  padding: 0px 12px 0px 0px;
+  border-radius: 0px 5px 5px 0px;
+}
+
+#custom-window-name {
+  color: #68b0d6;
+  margin-right: 10px;
+  background-color: #1a1c2b;
+}
+
+#custom-pacman-update-icon {
+  background-color: #68b0d6;
+  color: #181926;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+#custom-pacman-update {
+  color: #8bd5ca;
+  margin: 5px 10px 5px 0px;
+}
+
+/* Основні стилі для воркспейсів */
+#workspaces {
+  background-color: transparent;
+  margin: 5px 0;
+}
+
+/* Всі воркспейси за замовчуванням - синій колір */
+#workspaces button {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 0 8px;
+  min-width: 30px;
+  color: #8aadf4;  /* Синій - стандартний колір */
+  background-color: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+
+/* Порожні воркспейси - зелений колір */
+#workspaces button.persistent {
+  color: #a6da95;  /* Зелений - порожні воркспейси */
+}
+
+/* При наведенні */
+#workspaces button:hover {
+  background-color: transparent;
+  box-shadow: none;
+  text-shadow: inherit;
+  border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Активний воркспейс - фіолетовий */
+#workspaces button.focused {
+  color: #c6a0f6;  /* Фіолетовий - активний воркспейс */
+  background-color: transparent;
+  border-bottom: 3px solid #c6a0f6;
+  border-radius: 0;
+}
+
+/* Воркспейси з вікнами - фіолетовий */
+#workspaces button.visible {
+  color: #c6a0f6;  /* Фіолетовий - воркспейси з вікнами */
+  background-color: transparent;
+  border-bottom: 3px solid rgba(198, 160, 246, 0.5);
+}
+
+/* Важливі повідомлення */
+#workspaces button.urgent {
+  color: #ed8796;
+  background-color: #2a2d45;
+  border-bottom: 3px solid #ed8796;
+}
+
+
+#battery {
+  color: #a6da95;
+  /* margin: 0px 10px 0px 0px; */
+}
+
+#pulseaudio,
+#backlight {
+  font-size: 15px;
+  background-color: #2a2d45;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+#backlight {
+  color: #eed49f;
+  padding: 0px 10px 0px 10px;
+  border-radius: 5px 0px 0px 5px;
+}
+
+#pulseaudio {
+  color: #91d7e3;
+  padding: 0px 10px 0px 0px;
+  border-radius: 0px 5px 5px 0px;
+}
+
+#custom-right-arr {
+  color: #8aadf4;
+  background-color: #1a1c2b;
+}
+
+#custom-pacman {
+  color: #68b0d6;
+  background-color: #1a1c2b;
+}
+
+#network {
+  color: #c6a0f6;
+  margin-right: 10px;
+  background-color: #1a1c2b;
+}
+
+#custom-dot {
+  color: #6e738d;
+  padding-right: 10px;
+  background-color: #1a1c2b;
+}
+
+#custom-dot-alt {
+  color: #a5adcb;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+#disk {
+  color: #68b0d6;
+  background-color: #1a1c2b;
+}
+
+#custom-clock-icon {
+  color: #cad3f5;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+#custom-filler {
+  color: #6e738d;
+  padding-left: 0px;
+  padding-right: 9px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+#custom-filler2 {
+  color: #6e738d;
+  padding-left: 3px;
+  padding-right: 9px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+#clock {
+  padding-left: 10px;
+}
+
+/*# sourceMappingURL=style.css.map */
+

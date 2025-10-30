@@ -1,0 +1,24 @@
+# Temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Backup files
+*.bak
+*.backup
+
+# Personal files
+Pictures/wallpapers/*
+!Pictures/wallpapers/.gitkeep
+
+# Cache and runtime
+.cache/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Keep directory structure
+!.gitkeep

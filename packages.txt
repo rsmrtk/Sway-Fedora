@@ -1,0 +1,39 @@
+# Core Sway packages
+sway
+swaybg
+swayidle
+swaylock-effects
+sway-systemd
+wlroots0.18
+
+# Terminal
+kitty
+
+# Status bar
+waybar
+
+# Application launchers
+rofi
+wofi
+
+# Notifications
+dunst
+mako
+
+# Utilities
+grim
+grimblast
+slurp
+wl-clipboard
+brightnessctl
+network-manager-applet
+
+# File manager
+thunar
+
+# Additional packages
+autotiling-rs
+azote
+polkit-gnome
+wf-recorder
+xwayland
