@@ -14,6 +14,54 @@ A complete Sway window manager configuration with Waybar, optimized for Fedora L
 - **Screen Recording**: wf-recorder support
 - **Dual Monitor**: Pre-configured for dual monitor setup (DP-3 and eDP-1)
 
+## Screenshots
+
+### Desktop Overview
+- Clean, minimal desktop with Waybar status bar at the top
+- Automatic window tiling with gaps between windows
+- Dark theme with blue accent colors (#3457D5)
+- System information displayed in Waybar (CPU, RAM, network, time)
+
+### Window Tiling
+- Automatic spiral tiling with autotiling-rs
+- Configurable gaps (default: 3px inner/outer)
+- Floating windows support with Super+Space
+- Multiple workspace support with visual indicators
+
+### Application Launcher (Rofi)
+- Modern dark theme with Catppuccin colors
+- Quick application search and launch
+- Window switcher and file browser modes
+- Customizable with .config/rofi/config.rasi
+
+### Terminal (Kitty)
+- Mocha color scheme for comfortable coding
+- GPU-accelerated rendering
+- Ligature support for programming fonts
+- Split panes and tabs support
+
+### Notifications (Dunst)
+- Minimal notification design
+- Positioned top-right corner
+- Progress bars for volume/brightness changes
+- Click actions and timeout controls
+
+### Lock Screen (Swaylock-effects)
+- Blurred background with clock display
+- Blue accent ring (#3385F5)
+- Smooth fade-in animation
+- Password input with visual feedback
+
+## Demo
+
+To see a demonstration of the installation process without actually installing:
+
+```bash
+./demo.sh
+```
+
+This will show you how the installer works with colorful ASCII art and progress indicators.
+
 ## Installation
 
 ### 1. Install required packages
