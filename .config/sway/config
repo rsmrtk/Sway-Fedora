@@ -79,7 +79,7 @@ bindsym $mod+N exec "killall -SIGUSR1 waybar"
     bindsym $mod+Return exec kitty
 
 # start program launcher
-    bindsym $mod+d exec /home/r/rofi-sway.sh -show drun
+    bindsym $mod+d exec ~/rofi-sway.sh -show drun
     bindsym $mod+m exec wofi
 
 #dunst

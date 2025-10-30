@@ -1,0 +1,2 @@
+#!/bin/sh
+swaybg -i ~/Pictures/wallpapers/wallpaper.jpg -m fill
