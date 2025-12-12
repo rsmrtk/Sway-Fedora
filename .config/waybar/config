@@ -23,6 +23,7 @@
   "modules-center": ["sway/workspaces"],
   "modules-right": [
     "battery",
+    "custom/layout",
     "custom/dot",
     "backlight",
     "pulseaudio",
@@ -84,16 +85,16 @@
     "all-outputs": true,
     "format": "{index}",
     "persistent-workspaces": {
-      "1": ["DP-3", "eDP-1"],
-      "2": ["DP-3", "eDP-1"],
-      "3": ["DP-3", "eDP-1"],
-      "4": ["DP-3", "eDP-1"],
-      "5": ["DP-3", "eDP-1"],
-      "6": ["DP-3", "eDP-1"],
-      "7": ["DP-3", "eDP-1"],
-      "8": ["DP-3", "eDP-1"],
-      "9": ["DP-3", "eDP-1"],
-      "10": ["DP-3", "eDP-1"]
+      "1": ["HDMI-A-5", "eDP-1"],
+      "2": ["HDMI-A-5", "eDP-1"],
+      "3": ["HDMI-A-5", "eDP-1"],
+      "4": ["HDMI-A-5", "eDP-1"],
+      "5": ["HDMI-A-5", "eDP-1"],
+      "6": ["HDMI-A-5", "eDP-1"],
+      "7": ["HDMI-A-5", "eDP-1"],
+      "8": ["HDMI-A-5", "eDP-1"],
+      "9": ["HDMI-A-5", "eDP-1"],
+      "10": ["HDMI-A-5", "eDP-1"]
     }
   },
   "tray": {
@@ -130,6 +131,13 @@
     "max-length": 10,
     "on-click-right": "htop"
   },
+  "custom/layout": {
+    "return-type": "json",
+    "exec": "~/.config/waybar/scripts/layout.sh --watch",
+    "format": "{text}",
+    "tooltip": true,
+    "tail": true
+  },
   "backlight": {
     "device": "amdgpu_bl1",
     "format": "{icon} {percent} ",
@@ -159,17 +167,21 @@
     "on-click-right": "pavucontrol"
   },
   "battery": {
-    "bat": "BAT0",
+    "bat": "BAT1",
     "interval": 10,
     "states": {
       "warning": 30,
       "critical": 15
     },
-    "format": " {icon} {capacity}%",
-    "format-charging": "󰂄 {capacity}%",
+    "format": "{icon} {capacity}% ({time})",
+    "format-charging": "󰂄 {capacity}% ({time})",
+    "format-plugged": "󰚥 {capacity}%",
+    "format-full": "󰁹 {capacity}%",
+    "format-time": "{H}h {M}m",
     "format-icons": ["", "", "", "", "", "", "", "", "", ""],
-    "max-length": 25,
-    "tooltip": false
+    "max-length": 35,
+    "tooltip": true,
+    "tooltip-format": "Battery: {capacity}%\nTime remaining: {time}\nPower draw: {power}W"
   },
   "custom/right-arr": {
     "format": "  "

@@ -2,10 +2,14 @@
 #
 # Read `man 5 sway` for a complete reference.
 
+# Set XDG_CURRENT_DESKTOP for proper portal support
+exec export XDG_CURRENT_DESKTOP=sway
+
 #*****************************************************************
 
 # Monitor Configuration
 output DP-3 mode 3840x1080@240Hz
+output HDMI-A-5 mode 3840x1080@120Hz
 output eDP-1 mode 1920x1080@144Hz position 3840 0
 
 #*****************************************************************
@@ -30,8 +34,9 @@ output eDP-1 mode 1920x1080@144Hz position 3840 0
     exec_always --no-startup-id $idle_path
     exec_always --no-startup-id ~/.config/sway/scripts/battery-low-notify.sh
     exec_always --no-startup-id ~/.config/sway/scripts/low_bat_notifier.sh
+    exec_always --no-startup-id ~/.config/sway/scripts/xdg-desktop-portal.sh
 #    exec_always --no-startup-id easyeffects --gapplication-service
-    exec_always brightnessctl set 10%
+    exec_always brightnessctl -d nvidia_wmi_ec_backlight set 100%
 #    exec_always thunar --daemon
     exec --no-startup-id /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
     exec --no-startup-id nm-applet
@@ -79,7 +84,7 @@ bindsym $mod+N exec "killall -SIGUSR1 waybar"
     bindsym $mod+Return exec kitty
 
 # start program launcher
-    bindsym $mod+d exec ~/rofi-sway.sh -show drun
+    bindsym $mod+d exec /home/r/rofi-sway.sh -show drun
     bindsym $mod+m exec wofi
 
 #dunst
