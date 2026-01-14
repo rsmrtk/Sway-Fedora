@@ -2,9 +2,9 @@
 * {
   padding: 0;
   margin: 0;
-  font-family: JetBrainsMono Nerd Font;
+  font-family: Liga Comic Mono;
   font-weight: bold;
-  font-size: 16px;
+  font-size: 18px;
   background-color: #1a1c2b; /* Reduced opacity background */ 
 }
 
@@ -18,7 +18,7 @@ window#waybar {
 }
 
 #custom-launcher {
-  font-size: 20px;
+  font-size: 35px;
   color: #00bfff;
   padding-right: 10px;
   background-color: #1a1c2b;
@@ -53,7 +53,7 @@ window#waybar {
 #cpu,
 #memory,
 #temperature {
-  font-size: 15px;
+  font-size: 18px;
   background: #2a2d45;
   margin-top: 5px;
   margin-bottom: 5px;
@@ -111,9 +111,12 @@ window#waybar {
   min-width: 30px;
   color: #8aadf4;  /* Синій - стандартний колір */
   background-color: transparent;
+  background-image: none;
   border: none;
   border-bottom: 3px solid transparent;
   border-radius: 0;
+  outline: none;
+  box-shadow: none;
   transition: all 0.3s ease;
 }
 
@@ -125,9 +128,10 @@ window#waybar {
 /* При наведенні */
 #workspaces button:hover {
   background-color: transparent;
-  box-shadow: none;
+  box-shadow: inset 0 -3px 0 0 rgba(255, 255, 255, 0.3);
   text-shadow: inherit;
-  border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+  border: none;
+  outline: none;
 }
 
 /* Активний воркспейс - фіолетовий */
@@ -153,14 +157,52 @@ window#waybar {
 }
 
 
-#battery {
+#battery,
+#custom-layout {
   color: #a6da95;
-  /* margin: 0px 10px 0px 0px; */
+  font-size: 18px;
+  background-color: #2a2d45;
+  padding: 0px 10px 0px 10px;
+  margin: 5px 5px 5px 0px;
+  border-radius: 5px;
+}
+
+#battery {
+  margin-right: 0;
+  border-radius: 5px 0px 0px 5px;
+}
+
+#custom-layout {
+  margin-left: 0;
+  border-radius: 0px 5px 5px 0px;
+  letter-spacing: 0.05em;
+}
+
+#battery.warning {
+  color: #eed49f;
+  background-color: #3a3d55;
+}
+
+#battery.critical {
+  color: #ed8796;
+  background-color: #4a2d45;
+  animation: blink 0.5s linear infinite;
+}
+
+#battery.charging {
+  color: #8bd5ca;
+  background-color: #2a3d45;
+}
+
+@keyframes blink {
+  to {
+    background-color: #5a3d55;
+  }
 }
 
 #pulseaudio,
 #backlight {
-  font-size: 15px;
+  font-size: 18px;
   background-color: #2a2d45;
   margin-top: 5px;
   margin-bottom: 5px;
@@ -240,7 +282,7 @@ window#waybar {
 
 #clock {
   padding-left: 10px;
+  font-size: 19px;
 }
 
 /*# sourceMappingURL=style.css.map */
-
